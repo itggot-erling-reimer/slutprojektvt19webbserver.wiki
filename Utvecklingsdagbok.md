@@ -1,3 +1,28 @@
+# 4 April 2019
+## Vad gick bra?
+Göra sekvensdiagram för att göra/redigera konto, posts och threads.
+## Vad gick dåligt?
+Strukturera min kod, la dock inte så mycket tid på detta.
+## Vad ska jag göra nästa gång?
+Göra klart alla mina sekvensdiagram, strukturera klart min kod.
+--------------------------------------------------------------------------------------------------------------------------
+# 28 mars 2019
+## Vad gick bra?
+Fick större förståelse för hur sekvensdiagram fungerar. Gjorde ett väldigt simpelt sekvensdiagram (som måste kompletteras).
+## Vad gick dåligt?
+Att faktiskt arbeta med rätt projekt. Slösade en stor del av min tid på helt orelaterade arbeten från andra ämnen jag har hamnat bakom med. Kommer inte hända igen.
+## Vad ska jag göra nästa gång?
+Göra klart mitt sekvensdiagram, databas och gränssnitt för mitt forum.
+--------------------------------------------------------------------------------------------------------------------------
+# 21 mars 2019
+## Vad gick bra?
+Bestämt mig att göra ett forum där man kan göra inlägg(ladda upp text, bilder, videos), redigera och kommentera. Kommer inkludera att man kan göra ett konto samt logga in.
+## Vad gick dåligt?
+Försöka få mitt DBSequence ramverk att fungera. Göra ett logiskt sekvensdiagram.
+## Vad ska jag göra nästa gång?
+Lära mig och förhoppningsvis göra ett sekvensdiagram, och kunna implementera en fungerande databas.
+
+--------------------------------------------------------------------------------------------------------------------------
 # Mall
 ## Vad gick bra?
 
