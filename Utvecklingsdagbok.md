@@ -1,3 +1,12 @@
+# 25 April 2019
+## Vad gick bra?
+Har börjat utforma min sida och implementerat en fungerande login samt registrera-funktion.
+## Vad gick dåligt?
+Det tog en timme av troubleshooting för att få min registrera-funktion att föra in ny användarinfo i databasen.
+## Vad ska jag göra nästa gång?
+Då ska jag försöka göra det möjligt att skapa posts, redigera och radera dem.
+--------------------------------------------------------------------------------------------------------------------------
+
 # 4 April 2019
 ## Vad gick bra?
 Göra sekvensdiagram för att göra/redigera konto, posts och threads.
