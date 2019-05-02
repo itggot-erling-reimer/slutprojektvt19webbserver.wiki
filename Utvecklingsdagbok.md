@@ -1,4 +1,11 @@
-# 25 April 2019
+# 2 maj 2019
+## Vad gick bra?
+Försökt fixa att man inte kan registrera med vilka namn/lösenord/E-mails som helst.
+# Vad gick dåligt?
+Att faktiskt få mina registrerings-termer att fungera.
+## Vad ska jag göra nästa gång?
+Göra det möjligt att göra blogginlägg, och förhoppningsvis kunna redigera/radera och kommentera på dem.
+--------------------------------------------------------------------------------------------------------------------------25 April 2019
 ## Vad gick bra?
 Har börjat utforma min sida och implementerat en fungerande login samt registrera-funktion.
 ## Vad gick dåligt?
