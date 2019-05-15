@@ -1,3 +1,12 @@
+
+# 15 maj 2019
+## Vad gick bra?
+Har skapat en fungerande loginfunktion, som kompletterar registerfunktionen. Det är nu även möjligt att göra inlägg, med korresponderande databas (vilket innehåller post-id, vem som skapade inlägget etc).
+# Vad gick dåligt?
+Går ej att kryptera databas, då Bcrypt inte verkar fungera på min dator. Satt och troubleshoota i flera timmar utan något resultat.
+## Vad ska jag göra nästa gång?
+Jobbar på att kunna skapa inlägg, detta inlägg kommer då vara kopplat till skaparen (user_id) samt sin egen id.
+-------------------------------------------------------------------------------------------------------------------------
 # 2 maj 2019
 ## Vad gick bra?
 Försökt fixa att man inte kan registrera med vilka namn/lösenord/E-mails som helst.
@@ -7,7 +16,7 @@ Att faktiskt få mina registrerings-termer att fungera.
 Göra det möjligt att göra blogginlägg, och förhoppningsvis kunna redigera/radera och kommentera på dem.
 --------------------------------------------------------------------------------------------------------------------------25 April 2019
 ## Vad gick bra?
-Har börjat utforma min sida och implementerat en fungerande login samt registrera-funktion.
+Har börjat utforma min sida och implementerat en fungerande registrera-funktion.
 ## Vad gick dåligt?
 Det tog en timme av troubleshooting för att få min registrera-funktion att föra in ny användarinfo i databasen.
 ## Vad ska jag göra nästa gång?
