@@ -1,4 +1,11 @@
-
+# 15 maj 2019 (Hej igen ;))
+## Vad gick bra?
+Nu kan man göra inlägg (även fast det endast funkar hälften av ggr på min dator), och man kan även se sina tidigare posts. Även lagt till Loggout knapp. När man loggar ut, och loggar in igen så kan man fortfarande se sina posts.
+# Vad gick dåligt?
+Det underliggande temat för detta arbete är hur dåligt min dator fungerar, den verkar avinstallera gems helt själv samt annat mischief. Tror jag råkat ha skapat första fungerande levande AI.
+## Vad ska jag göra nästa gång?
+De primära funktioner som jag skulle implementera enligt min planering (Login, Registrera, Logout, create post), är implementerade och fungerar. Sålänge jag inte använde min skollaptop, för att då fungerar ingenting. Ska kanske möjligen lägga till att man kan radera eller redigera sina inlägg.
+-------------------------------------------------------------------------------------------------------------------------
 # 15 maj 2019
 ## Vad gick bra?
 Har skapat en fungerande loginfunktion, som kompletterar registerfunktionen. Det är nu även möjligt att göra inlägg, med korresponderande databas (vilket innehåller post-id, vem som skapade inlägget etc).
